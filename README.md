@@ -10,7 +10,7 @@ I am a passionate Full Stack Software Engineer with strong expertise in building
 
 ## 🌐 Live Portfolio
 
-👉 https://rizwanyousaf.github.io/
+👉 https://rizwan-yousaf.github.io/
 
 ---
 
