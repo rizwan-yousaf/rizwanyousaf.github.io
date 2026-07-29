@@ -344,12 +344,20 @@
   .pill:hover{ border-color:var(--teal); color:var(--teal); }
 
   /* ---------- PROJECTS ---------- */
+  .proj-list{ display:flex; flex-direction:column; gap:22px; }
   .proj-card{
     border:1px solid var(--line); background:var(--ink-2); padding:34px; position:relative; overflow:hidden;
+    transition:border-color .3s, transform .3s;
   }
+  .proj-card:hover{ border-color:rgba(63,217,199,0.35); transform:translateY(-3px); }
   .proj-card::before{
-    content:'01'; position:absolute; top:18px; right:24px; font-family:'Space Grotesk'; font-weight:700;
+    content:attr(data-num); position:absolute; top:18px; right:24px; font-family:'Space Grotesk'; font-weight:700;
     font-size:80px; color:rgba(255,255,255,0.03); line-height:1;
+  }
+  .proj-top{ display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+  .proj-badge{
+    font-family:'JetBrains Mono'; font-size:10px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--amber); border:1px solid rgba(232,169,74,.4); padding:4px 9px; white-space:nowrap;
   }
   .proj-kicker{ font-family:'JetBrains Mono'; font-size:11px; letter-spacing:.1em; color:var(--teal); text-transform:uppercase; }
   .proj-title{ font-family:'Space Grotesk'; font-weight:700; font-size:24px; margin-top:12px; }
@@ -720,14 +728,79 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="sec-num">04 / Cargo</div>
-      <h2 class="sec-title">Featured <span class="accent">project</span></h2>
+      <h2 class="sec-title">Featured <span class="accent">projects</span></h2>
     </div>
-    <div class="proj-card reveal">
-      <div class="proj-kicker">Final Year Project · 2020 – 2021</div>
-      <div class="proj-title">Smile Charities System</div>
-      <p class="proj-desc">A social welfare platform built to bring charity work online — giving people in need a way to reach out for help digitally, while letting donors contribute money directly and transparently. Built end-to-end as a final year project, from database design through to a working web application.</p>
-      <div class="proj-tags">
-        <span class="tag">Social Welfare</span><span class="tag">Web Application</span><span class="tag">Online Donations</span><span class="tag">Final Year Project</span>
+    <div class="proj-list">
+      <div class="proj-card reveal" data-num="01">
+        <div class="proj-top">
+          <div class="proj-kicker">Jazz Mosafir · 2023 – Present</div>
+          <span class="proj-badge">In Production</span>
+        </div>
+        <div class="proj-title">Multi-Vendor Travel Integration Platform</div>
+        <p class="proj-desc">Led the integration layer connecting airline, hotel, tour/activity, and visa APIs — including PIA, FlyJinnah, AirBlue, Serene, and Hotelbeds/Ascendent — into a single booking flow, alongside multi-gateway payments and real-time SMS/WhatsApp/Email alerts for every stage of a trip.</p>
+        <div class="proj-tags">
+          <span class="tag">Airline APIs</span><span class="tag">Hotel APIs</span><span class="tag">Visa APIs</span><span class="tag">Payment Gateways</span><span class="tag">Real-time Alerts</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" data-num="02">
+        <div class="proj-top">
+          <div class="proj-kicker">Revolve AI Software Company · 2022 – 2023</div>
+          <span class="proj-badge">AI-Powered</span>
+        </div>
+        <div class="proj-title">WaterX — Water Leakage Detection System</div>
+        <p class="proj-desc">Built the Laravel API layer and Vue/Inertia front-end for an AI-powered system that detects water leakage in real time, pushing instant alerts to field teams via SMS, WhatsApp, and Email so leaks get caught before they become losses.</p>
+        <div class="proj-tags">
+          <span class="tag">Laravel</span><span class="tag">Vue.js</span><span class="tag">Inertia.js</span><span class="tag">AI Detection</span><span class="tag">Real-time Alerts</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" data-num="03">
+        <div class="proj-top">
+          <div class="proj-kicker">AKITS / Pk-Team Software Company · 2021 – 2022</div>
+          <span class="proj-badge">Enterprise</span>
+        </div>
+        <div class="proj-title">HRM System</div>
+        <p class="proj-desc">A full-featured HR management system covering attendance, leave management, calendar integration, reporting, and team goal tracking — built to give teams one place to manage the entire employee lifecycle.</p>
+        <div class="proj-tags">
+          <span class="tag">Laravel</span><span class="tag">Attendance</span><span class="tag">Leave Management</span><span class="tag">Reporting</span><span class="tag">Team Goals</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" data-num="04">
+        <div class="proj-top">
+          <div class="proj-kicker">AKITS / Pk-Team Software Company · 2021 – 2022</div>
+          <span class="proj-badge">Multilingual</span>
+        </div>
+        <div class="proj-title">Freelance Management System</div>
+        <p class="proj-desc">A platform for managing freelance work end-to-end, shipped with multilingual support in English and French to serve clients and freelancers across regions without a language barrier.</p>
+        <div class="proj-tags">
+          <span class="tag">Laravel</span><span class="tag">Multilingual</span><span class="tag">English/French</span><span class="tag">Workflow Management</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" data-num="05">
+        <div class="proj-top">
+          <div class="proj-kicker">Eziline Software House Pvt Ltd · 2021</div>
+          <span class="proj-badge">Leadership</span>
+        </div>
+        <div class="proj-title">Internship Portal</div>
+        <p class="proj-desc">Built an internship management portal from scratch while supervising 30+ PHP/Laravel interns — handling technical guidance, code reviews, and daily task management alongside the development work.</p>
+        <div class="proj-tags">
+          <span class="tag">Laravel</span><span class="tag">Team Leadership</span><span class="tag">Task Management</span><span class="tag">Mentorship</span>
+        </div>
+      </div>
+
+      <div class="proj-card reveal" data-num="06">
+        <div class="proj-top">
+          <div class="proj-kicker">Final Year Project · 2020 – 2021</div>
+          <span class="proj-badge">Social Welfare</span>
+        </div>
+        <div class="proj-title">Smile Charities System</div>
+        <p class="proj-desc">A social welfare platform built to bring charity work online — giving people in need a way to reach out for help digitally, while letting donors contribute money directly and transparently. Built end-to-end as a final year project, from database design through to a working web application.</p>
+        <div class="proj-tags">
+          <span class="tag">Social Welfare</span><span class="tag">Web Application</span><span class="tag">Online Donations</span><span class="tag">Final Year Project</span>
+        </div>
       </div>
     </div>
   </div>
