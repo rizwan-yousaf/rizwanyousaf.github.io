@@ -164,7 +164,7 @@ A charity management platform that helps donors support deserving people online.
 https://linkedin.com/in/rizwan-yousaf-630072213
 
 🐙 GitHub:
-https://github.com/rizwanyousaf
+https://github.com/rizwan-yousaf
 
 ---
 
